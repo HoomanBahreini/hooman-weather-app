@@ -1,0 +1,10 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+bin/
+obj/
+
+# React
+node_modules/
+build/
